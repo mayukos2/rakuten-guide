@@ -1,0 +1,1 @@
+window.SEARCH_CONFIG=Object.freeze({"endpoint":"https://mayuko-rakuten-search.ys21201-0425.workers.dev/search","portalOrigin":"https://mayuko-product-flow-preview.mayuko-oshinstastory.chatgpt.site"});
